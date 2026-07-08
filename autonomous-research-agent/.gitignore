@@ -1,0 +1,32 @@
+# Environment variables (IMPORTANT - API keys!)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+outputs/*.pdf
+outputs/*.md
+
+# Search history (optional)
+data/search_history.json
+
+# Logs
+*.log
